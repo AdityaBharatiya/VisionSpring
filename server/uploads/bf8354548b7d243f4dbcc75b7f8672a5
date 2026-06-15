@@ -1,0 +1,9 @@
+category,quantity,unit_cost
+Food,100,20
+Medicine,60,50
+Education,40,100
+Transport,30,15
+Sanitation,70,10
+Utilities,50,25
+Health,80,60
+Shelter,90,40

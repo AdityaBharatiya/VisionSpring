@@ -1,0 +1,5 @@
+outreach_id,link,patient_id,report_id,type,title
+dummy,https://example.com/1.pdf,PAT007,RPT007,Medical,Health Checkup 1
+dummy,https://example.com/2.pdf,PAT008,RPT008,Dental,Dental Screening
+dummy,https://example.com/1.pdf,PAT005,RPT005,Medical,Health Checkup 1
+dummy,https://example.com/2.pdf,PAT006,RPT006,Dental,Dental Screening

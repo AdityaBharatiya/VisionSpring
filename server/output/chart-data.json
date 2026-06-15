@@ -1,0 +1,46 @@
+{
+  "generated_at": "2025-07-13T09:56:32",
+  "row_count": 46,
+  "insights": [
+    {
+      "title": "Most common lens power dispensed",
+      "detail": "-1.00 D"
+    },
+    {
+      "title": "Top-5 lens powers",
+      "detail": "-1.00 D - 3 pts (23.1%); +2.00 D - 3 pts (23.1%); -0.75 D - 3 pts (23.1%); -1.50 D - 2 pts (15.4%); -1.25 D - 2 pts (15.4%)"
+    },
+    {
+      "title": "Lens power distribution (0.50 D bins)",
+      "detail": "(-4.501, -4.0] -> 2; (-4.0, -3.5] -> 0; (-3.5, -3.0] -> 2; (-3.0, -2.5] -> 1; (-2.5, -2.0] -> 3; (-2.0, -1.5] -> 4; (-1.5, -1.0] -> 5; (-1.0, -0.5] -> 5; (-0.5, 0.0] -> 1; (0.0, 0.5] -> 0; (0.5, 1.0] -> 2; (1.0, 1.5] -> 3; (1.5, 2.0] -> 4; (2.0, 2.5] -> 2; (2.5, 3.0] -> 2; (3.0, 3.5] -> 0"
+    },
+    {
+      "title": "Myopia / Hyperopia split",
+      "detail": "Myopic: 50.0%, Hyperopic: 32.6%, Emmetropic: 17.4%"
+    },
+    {
+      "title": "Astigmatism prevalence (|cyl|>=1 D)",
+      "detail": "13.0%"
+    },
+    {
+      "title": "Most common power per 10-year age band",
+      "detail": "[10, 20): -4.00 D (13.3%); [20, 30): -0.50 D (33.3%); [30, 40): -0.75 D (28.6%); [40, 50): +1.00 D (33.3%); [50, 60): +0.25 D (20.0%); [60, 70): +0.50 D (20.0%); [70, 80): +2.75 D (50.0%)"
+    },
+    {
+      "title": "Children (<=17 y) with high myopia (<=-6 D)",
+      "detail": "0.0%"
+    },
+    {
+      "title": "Mean DeltaSphere in children with follow-up",
+      "detail": "-0.31 D"
+    },
+    {
+      "title": "Most productive trainer",
+      "detail": "T01 (score 0.04)"
+    },
+    {
+      "title": "Overall average exam time",
+      "detail": "403.6 s"
+    }
+  ]
+}
